@@ -1,0 +1,18 @@
+type: hyperskill
+title: Customer Feedback Service
+language: English
+summary: "<p>There are many market places on the Internet and customers often rate\
+  \ goods they buy. This project offers you an opportunity to try yourself in building\
+  \ a web service for saving, storing and finding customer feedback data using Spring\
+  \ Boot and the popular MongoDB database.</p>"
+programming_language: Java
+programming_language_version: 11
+content:
+  - Customer Feedback Service
+additional_files:
+  - name: build.gradle
+    visible: true
+  - name: settings.gradle
+    visible: true
+mode: Study
+yaml_version: 5

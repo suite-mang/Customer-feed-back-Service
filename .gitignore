@@ -1,0 +1,15 @@
+# Build output
+build/
+out/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+
+# Hyperskill account-specific metadata
+*-remote-info.yaml
+
+# OS
+.DS_Store
+Thumbs.db

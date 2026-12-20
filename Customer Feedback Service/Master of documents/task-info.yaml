@@ -1,0 +1,30 @@
+type: edu
+files:
+  - name: src/feedbackservice/FeedbackApplication.java
+    visible: true
+    learner_created: false
+  - name: src/resources/application.properties
+    visible: true
+    learner_created: false
+  - name: test/FeedbackItem.java
+    learner_created: false
+  - name: test/FeedbackServiceTests.java
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: src/feedbackservice/Feedback.java
+    visible: true
+    learner_created: true
+  - name: src/feedbackservice/FeedbackRepository.java
+    visible: true
+    learner_created: true
+  - name: src/feedbackservice/FeedbackController.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/409/stages/2395/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 20 Dec 2026 13:47:30 UTC"
+record: -1
